@@ -1,7 +1,8 @@
 stable-baselines3
 gym
 torch
-numpy
+numpy==1.24.4
 matplotlib
 pandas
 tensorboard
+shimmy>=2.0
